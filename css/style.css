@@ -1579,19 +1579,6 @@ html.menu-open .menu__aside {
   transition: transform 0.75s var(--ease);
 }
 
-.case[data-case="8"] {
-  background: #c9d4d9 url("../img/8_TopAce.jpg") center top / cover;
-}
-
-.case[data-case="8"] .case__img {
-  top: 32px;
-  object-position: center top;
-}
-
-.case[data-case="3"] .case__img {
-  object-position: 68% center;
-}
-
 .case:hover .case__img,
 .case:focus-visible .case__img {
   transform: scale(1.12) translate(calc(var(--px, 0) * 6px), calc(var(--py, 0) * 6px));
